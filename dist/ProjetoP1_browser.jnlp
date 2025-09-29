@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<jnlp spec="1.0" xmlns:jfx="http://javafx.com" href="ProjetoP1_browser.jnlp">
+  <information>
+    <title>ProjetoP1</title>
+    <vendor>2830482411013</vendor>
+    <description>null</description>
+    <offline-allowed/>
+  </information>
+  <resources>
+    <j2se version="1.6+" href="http://java.sun.com/products/autodl/j2se"/>
+    <jar href="ProjetoP1.jar" size="11318" download="eager" />
+    <jar href="lib\mysql-connector-java-8.0.18.jar" size="2330539" download="eager" />
+  </resources>
+  <applet-desc  width="800" height="600" main-class="projetop1.ProjetoP1"  name="ProjetoP1" >
+  </applet-desc>
+  <update check="always"/>
+</jnlp>
